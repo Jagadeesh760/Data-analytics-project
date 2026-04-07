@@ -1,0 +1,11 @@
+SELECT department, COUNT(*) AS total_employees
+FROM employees
+GROUP BY department;# Data Analytics Project
+
+## Skills Used
+- SQL (GROUP BY, JOIN, Aggregate functions)
+- Excel
+- Power BI (Learning)
+
+## About
+This repository contains my practice work in data analytics.
